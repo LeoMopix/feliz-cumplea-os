@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feliz Cumpleaños ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="stars"></div>
+    <div id="moon"></div>
+    <div id="shooting-stars"></div>
+    <div id="floating-hearts"></div>
+
+    <div class="container">
+
+        <h2 class="frase">
+            Para la persona más importante de mi vida...
+        </h2>
+
+        <h1>
+            🎉 Feliz Cumpleaños, Mi Amor ❤️
+        </h1>
+
+        <p>
+            Hoy preparé algo muy especial para ti...
+        </p>
+
+        <button id="startButton">
+            ✨ Comenzar la sorpresa ✨
+        </button>
+
+    </div>
+
+   <section id="sorpresa" class="sorpresa oculto">
+
+    <h2 id="mensajeSorpresa"></h2>
+
+    <div class="corazon-grande">
+        ❤️
+    </div>
+
+    <p>
+        Preparé este pequeño regalo para recordarte cuánto te amo.
+    </p>
+
+    <button id="verGlobos">
+        🎈 Descubrir los globos 🎈
+    </button>
+
+</section>
+
+<section id="zonaGlobos" class="zona-globos oculto">
+
+    <div class="encabezado-globos">
+        <h2>🎈 Revienta los globos 🎈</h2>
+        <p>Cada uno guarda algo que quiero decirte...</p>
+        <span id="contadorGlobos">Mensajes descubiertos: 0 de 10</span>
+    </div>
+
+    <div id="contenedorGlobos"></div>
+
+    <div id="mensajeGlobo" class="mensaje-globo oculto"></div>
+    <button id="abrirCarta" class="boton-carta oculto">
+    💌 Abrir mi carta
+</button>
+
+</section>
+<!-- CARTA DE CUMPLEAÑOS -->
+<section id="seccionCarta" class="seccion-carta oculto">
+
+    <div id="sobre" class="sobre">
+        <div class="tapa-sobre"></div>
+
+        <div class="carta">
+            <h2>Para ti, mi amor ❤️</h2>
+
+            <p id="textoCarta"></p>
+
+            <button id="verRecuerdos" class="oculto">
+                ✨ Ver nuestros sueños ✨
+            </button>
+        </div>
+    </div>
+
+</section>
+
+<!-- GALERÍA DE RECUERDOS -->
+<section id="seccionRecuerdos" class="seccion-recuerdos oculto">
+
+    <div class="galeria">
+
+        <h2>Nuestros sueños y recuerdos ❤️</h2>
+
+        <p class="introduccion-recuerdos">
+            Algunas imágenes representan momentos que todavía viven en nuestra
+            imaginación, pero espero que algún día podamos convertirlos en realidad.
+        </p>
+
+        <div class="marco-imagen">
+            <img
+                id="fotoRecuerdo"
+                src="img/foto1.jpg"
+                alt="Uno de nuestros sueños juntos"
+            >
+        </div>
+
+        <p id="fraseRecuerdo" class="frase-recuerdo"></p>
+
+        <span id="contadorRecuerdo">1 de 4</span>
+
+        <div class="controles-recuerdos">
+            <button id="anteriorRecuerdo">
+                ← Anterior
+            </button>
+
+            <button id="siguienteRecuerdo">
+                Siguiente →
+            </button>
+            <button id="continuarPastel" class="oculto">
+                🎂 Continuar con tu sorpresa
+            </button>
+        </div>
+
+    </div>
+
+</section>
+<!-- PASTEL INTERACTIVO -->
+<section id="seccionPastel" class="seccion-pastel oculto">
+
+    <div id="confeti"></div>
+
+    <div class="contenido-pastel">
+
+        <h2>🎂 Feliz cumpleaños, My Love 🎂</h2>
+
+        <p id="instruccionPastel">
+            Toca el pastel para encender las velas.
+        </p>
+
+        <div id="pastel" class="pastel" role="button" tabindex="0">
+
+            <div class="vela vela-1">
+                <div class="llama"></div>
+            </div>
+
+            <div class="vela vela-2">
+                <div class="llama"></div>
+            </div>
+
+            <div class="vela vela-3">
+                <div class="llama"></div>
+            </div>
+
+            <div class="capa capa-superior">
+                <div class="crema"></div>
+            </div>
+
+            <div class="capa capa-media">
+                <div class="crema"></div>
+            </div>
+
+            <div class="capa capa-inferior">
+                <div class="crema"></div>
+            </div>
+
+            <div class="plato"></div>
+
+        </div>
+
+        <button id="soplarVelas" class="oculto">
+            ✨ Soplar las velas ✨
+        </button>
+
+    </div>
+
+</section>
+
+<!-- MENSAJE FINAL -->
+<!-- FINAL INOLVIDABLE -->
+<section id="mensajeFinal" class="mensaje-final oculto">
+
+    <div id="fuegosArtificiales"></div>
+    <div id="estrellasFinales"></div>
+
+    <div class="contenido-final">
+
+        <div id="escenaFinal1" class="escena-final">
+            <div class="corazon-final">❤️</div>
+
+            <h2>Feliz cumpleaños, mi amor</h2>
+
+            <p>
+                Gracias por dejarme formar parte de tu vida,
+                por cada llamada, cada sonrisa y cada momento
+                que compartimos incluso a la distancia.
+            </p>
+        </div>
+
+        <div id="escenaFinal2" class="escena-final oculto">
+            <h2>Quiero seguir caminando contigo...</h2>
+
+            <p>
+                Espero poder celebrar muchos cumpleaños más a tu lado,
+                cumplir nuestros sueños y transformar todas esas imágenes
+                que imaginamos juntos en recuerdos reales.
+            </p>
+        </div>
+
+        <div id="escenaFinal3" class="escena-final oculto">
+            <p class="frase-distancia">
+                La distancia podrá separar nuestros cuerpos,
+                pero nunca podrá separar nuestros corazones.
+            </p>
+
+            <div class="corazon-particulas" aria-hidden="true">
+                <span>❤</span>
+            </div>
+
+            <h1 class="te-amo-final">
+                Te amo infinitamente
+            </h1>
+
+            <p class="firma-final">
+                Feliz cumpleaños, My Love. ❤️
+            </p>
+
+            <p class="hecho-con-amor">
+                Hecho con todo mi amor para ti.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+</section>
+<audio id="musicaFondo" loop>
+    <source src="audio/musica.mp3.mp4" type="audio/mpeg">
+</audio>
+<script src="script.js"></script>
+
+</body>
+</html>
